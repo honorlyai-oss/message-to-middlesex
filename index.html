@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A heartfelt Teacher Appreciation Week tribute from students to teachers, administrators, and staff."
+    />
+    <title>Teacher Appreciation Week</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader" aria-label="Loading Teacher Appreciation Week website">
+      <div class="loader-card">
+        <span class="loader-spark"></span>
+        <p>Preparing something special...</p>
+      </div>
+    </div>
+
+    <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Teacher Appreciation Week home">
+        <span class="brand-mark">TAW</span>
+        <span>Teacher Appreciation Week</span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#message">Message</a>
+        <a href="#appreciation">Appreciation</a>
+        <a href="#wall">Wall</a>
+        <a href="#impact">Impact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="orb orb-one"></span>
+          <span class="orb orb-two"></span>
+          <span class="orb orb-three"></span>
+          <span class="sparkle sparkle-one">✦</span>
+          <span class="sparkle sparkle-two">✧</span>
+          <span class="sparkle sparkle-three">✶</span>
+          <span class="balloon balloon-one"></span>
+          <span class="balloon balloon-two"></span>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">From students, with gratitude</p>
+          <h1>Happy Teacher Appreciation Week</h1>
+          <p class="hero-subtitle">
+            To the teachers, administrators, and staff who show up every day,
+            inspire us, guide us, and make our school feel like a community —
+            thank you.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button" data-scroll-target="#message">
+              <span>Read Our Message</span>
+              <span class="button-shine"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-stats reveal" aria-label="Appreciation highlights">
+          <div>
+            <strong data-count="countless">Countless</strong>
+            <span>lessons taught</span>
+          </div>
+          <div>
+            <strong data-count="1000">0</strong>
+            <span>moments of encouragement</span>
+          </div>
+          <div>
+            <strong data-count="1">0</strong>
+            <span>school community</span>
+          </div>
+        </div>
+
+        <a class="scroll-indicator" href="#message" aria-label="Scroll to message">
+          <span></span>
+        </a>
+      </section>
+
+      <section id="message" class="message-section section-band">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Our message</p>
+          <h2>For the people who help shape who we become</h2>
+        </div>
+
+        <article class="message-card reveal">
+          <!-- EDIT THIS MESSAGE: Change the paragraphs below to personalize the tribute. -->
+          <p>
+            This week is about recognizing the people who do far more than
+            teach lessons, run classrooms, organize schedules, or lead a school.
+            It is about thanking the people who help shape who we become.
+          </p>
+          <p>
+            Every day, teachers, administrators, and staff give their time,
+            patience, energy, and care to students. Whether you are explaining
+            something one more time, offering encouragement, creating
+            opportunities, keeping the school running, or simply being someone
+            students can count on, your work matters more than you may realize.
+          </p>
+          <p>
+            For Teacher Appreciation Week, we wanted to create something
+            different: not just a card, not just an announcement, but a small
+            digital tribute to the people who make our school community
+            stronger.
+          </p>
+          <p>
+            Thank you for your dedication, your kindness, your leadership, and
+            your belief in students. Your impact reaches far beyond the
+            classroom.
+          </p>
+        </article>
+      </section>
+
+      <section id="appreciation" class="recognition-section section-band">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Special Appreciation</p>
+          <h2>To the leaders, educators, and staff who lift our school</h2>
+        </div>
+
+        <div class="recognition-grid">
+          <!-- EDIT THESE CARDS: Change titles and messages for your school. -->
+          <article class="recognition-card reveal">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 3l2.7 5.47 6.03.88-4.36 4.25 1.03 6-5.4-2.84-5.4 2.84 1.03-6-4.36-4.25 6.03-.88L12 3z" />
+              </svg>
+            </div>
+            <h3>To Our Superintendent</h3>
+            <p>
+              Thank you for your leadership, vision, and commitment to creating
+              a school community where students and staff can succeed.
+            </p>
+          </article>
+
+          <article class="recognition-card reveal">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 20h16v-2H4v2zm2-4h12l-1-7H7l-1 7zm4-11h4l1 2H9l1-2z" />
+              </svg>
+            </div>
+            <h3>To Our Principal</h3>
+            <p>
+              Thank you for guiding our school with dedication, patience, and
+              care. Your leadership helps make our building a place where
+              students can grow.
+            </p>
+          </article>
+
+          <article class="recognition-card reveal">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 12a4 4 0 100-8 4 4 0 000 8zm-7 9a7 7 0 0114 0H5zm14-8a3 3 0 100-6 3 3 0 000 6zm-1 2a5.5 5.5 0 014 5.3V21h-3a8.9 8.9 0 00-1-4.1V15z" />
+              </svg>
+            </div>
+            <h3>To Our Teachers &amp; Staff</h3>
+            <p>
+              Thank you for the lessons, support, encouragement, and countless
+              small moments that make a lasting difference.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="wall" class="wall-section section-band">
+        <div class="wall-header reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Appreciation Wall</p>
+            <h2>Small notes. Real gratitude.</h2>
+          </div>
+          <button class="secondary-button" id="openNoteForm">Add a Thank You Note</button>
+        </div>
+
+        <form class="note-form" id="noteForm" aria-label="Add a thank you note">
+          <label for="noteInput">Write a short thank-you note</label>
+          <div>
+            <input
+              id="noteInput"
+              maxlength="120"
+              placeholder="Example: Thank you for helping us believe in ourselves."
+              autocomplete="off"
+            />
+            <button type="submit">Add Note</button>
+          </div>
+        </form>
+
+        <div class="notes-grid" id="notesGrid">
+          <!-- EDIT DEFAULT NOTES: These are the starting appreciation messages. -->
+          <article class="note reveal">Thank you for believing in us.</article>
+          <article class="note reveal">You make learning meaningful.</article>
+          <article class="note reveal">Your patience matters.</article>
+          <article class="note reveal">You inspire more than you know.</article>
+          <article class="note reveal">Thank you for making school feel welcoming.</article>
+          <article class="note reveal">Your hard work does not go unnoticed.</article>
+          <article class="note reveal">You help students become better people.</article>
+          <article class="note reveal">Thank you for showing up every day.</article>
+        </div>
+      </section>
+
+      <section id="impact" class="impact-section section-band">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The Impact You Make</p>
+          <h2>What you do becomes part of who we are</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span>You teach</span>
+            <p>You turn questions into understanding and help students discover what they can do.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>You encourage</span>
+            <p>You remind students that effort matters and that growth is always possible.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>You support</span>
+            <p>You notice when someone needs help and create a place where they can keep going.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>You lead</span>
+            <p>You guide our school with purpose, care, and a belief in what students can become.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>You inspire</span>
+            <p>You make students curious, confident, and willing to try something new.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>You change lives</span>
+            <p>You leave an impact that follows students long after a class, hallway, or school year ends.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-section section-band">
+        <div class="quote-bg" aria-hidden="true"></div>
+        <blockquote class="reveal">
+          “Great schools are built by people who care.”
+          <cite>Thank you for being those people.</cite>
+        </blockquote>
+      </section>
+
+      <section class="celebration-section section-band">
+        <div class="celebration-panel reveal">
+          <p class="eyebrow">One more celebration</p>
+          <h2>A Small Website. A Big Thank You.</h2>
+          <p>
+            This project was made to celebrate the educators and leaders who
+            make a difference every single day. We hope it brings a smile to
+            your face and reminds you how appreciated you are.
+          </p>
+          <button class="primary-button" id="celebrateAgain">
+            <span>Celebrate Again</span>
+            <span class="button-shine"></span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Made with appreciation for Teacher Appreciation Week.</p>
+      <p>Computer Science project by Kevin Rand.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
